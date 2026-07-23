@@ -4,7 +4,7 @@ A modern, responsive personal portfolio website built with **React.js**, **Vite*
 
 ## 🌐 Live Demo
 
-🔗 https://your-vercel-url.vercel.app
+🔗 https://satyajitmathan-portfolio.vercel.app/
 
 ## ✨ Features
 

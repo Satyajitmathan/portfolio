@@ -120,7 +120,7 @@ export const Education = () => {
               </div>
             ))}
 
-            {/* Open To Work */}
+            {/* Open To Work
             <div className="relative grid md:grid-cols-2 gap-8 animate-fade-in">
               <div className="absolute left-0 md:left-1/2 top-0 w-3 h-3 bg-green-500 rounded-full -translate-x-1/2 ring-4 ring-background z-10" />
 
@@ -156,7 +156,7 @@ export const Education = () => {
                   </div>
                 </div>
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
       </div>

@@ -56,7 +56,7 @@ export const About = () => {
               </p>
               <p>
                 My primary expertise lies in React.js, JavaScript, Node.js, Express.js,
-                MongoDB, and Tailwind CSS. I have built multiple full-stack and frontend
+                MongoDB, and Tailwind CSS.I also have working knowledge of Java, Python, C, C++, and MySQL, enabling me to build well-rounded software solutions across different technologies. I have built multiple full-stack and frontend
                 projects, including a real-time chat application, RecipeHub, and a GitHub
                 Profile Finder.
               </p>

@@ -24,7 +24,7 @@ export const Footer = () => {
               </h2>
 
               <p className="mt-2 text-sm font-semibold bg-gradient-to-r from-primary to-blue-300 bg-clip-text text-transparent">
-                Building Modern Web Experiences
+                Building Modern Web Solutions
               </p>
 
               <p className="text-xs text-muted-foreground mt-1">
