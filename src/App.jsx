@@ -5,7 +5,7 @@ import { Projects } from "./sections/Projects";
 import { Education } from "./sections/Education";
 import { Contact } from "./sections/Contact";
 import { Footer } from "./layout/Footer";
-
+import { Skill } from "./sections/Skill";
 function App() {
   return (
     <div className="min-h-screen overflow-x-hidden">
@@ -13,6 +13,7 @@ function App() {
       <main>
         <Hero />
         <About />
+        <Skill />
         <Projects />
         <Education />
         <Contact />

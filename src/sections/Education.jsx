@@ -17,7 +17,7 @@ const education = [
   },
   {
     period: "2018 — 2020",
-    degree: "Higher Secondary",
+    degree: "Higher Secondary School",
     institute: "Shanti Institute of Management and Studies",
     description:
       "Completed higher secondary education with a strong academic record and developed an interest in computer science and technology.",
