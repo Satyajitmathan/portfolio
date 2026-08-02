@@ -24,7 +24,7 @@ import {
 import { VscVscode } from "react-icons/vsc";
 const frontend = [
   { name: "React.js", icon: FaReact },
-  { name: "JavaScript", icon: SiJavascript },
+//   { name: "JavaScript", icon: SiJavascript },
   { name: "HTML5", icon: FaHtml5 },
   { name: "CSS3", icon: FaCss3Alt },
   { name: "Tailwind CSS", icon: SiTailwindcss },
@@ -40,8 +40,8 @@ const backend = [
 ];
 
 const languages = [
+{ name: "JavaScript", icon: SiJavascript },
   { name: "Java", icon: FaJava },
-  { name: "JavaScript", icon: SiJavascript },
   { name: "Python", icon: FaPython },
   { name: "C / C++", icon: null },
 ];
